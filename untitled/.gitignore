@@ -1,0 +1,17 @@
+# Dependencias de Node.js (NUNCA SUBIR!)
+node_modules/
+
+# Archivos de construcción y distribución
+dist/
+build/
+
+# Ajustes personales del IDE WebStorm
+.idea/
+*.iws
+*.iml
+
+# Variables de entorno y del sistema
+.env
+.env.local
+.DS_Store
+Thumbs.db
