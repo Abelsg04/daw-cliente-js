@@ -1,0 +1,10 @@
+{
+  "name": "Tarea 01-RA1_bloque1y2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true
+}

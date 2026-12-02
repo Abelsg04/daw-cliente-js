@@ -1,0 +1,10 @@
+const nombreJugador = "Abel";
+let piezasBlancas = 16;
+let esTurnoBlancas = true;
+let piezaSeleccionada;
+let piezaCapturada = null;
+console.log(`Jugador: ${nombreJugador} (Tipo: ${typeof nombreJugador})`);
+console.log(`Piezas restantes: ${piezasBlancas} (Tipo: ${typeof piezasBlancas})`);
+console.log(`¿Es turno blancas?: ${esTurnoBlancas} (Tipo: ${typeof esTurnoBlancas})`);
+console.log(`Pieza seleccionada: ${piezaSeleccionada} (Tipo: ${typeof piezaSeleccionada})`);
+console.log(`Pieza capturada: ${piezaCapturada} (Tipo: ${typeof piezaCapturada})`);
