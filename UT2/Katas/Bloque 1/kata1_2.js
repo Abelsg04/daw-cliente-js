@@ -8,13 +8,12 @@
 // 2. Convierte explícitamente const casillasTexto = "64"; a número usando Number().
 // 3. Muestra por consola las piezas Unicode y el número de casillas calculado.
 
-    const REY_BLANCO = "♔";
+const REY_BLANCO = "♔";
 const DAMA_BLANCA = "♕";
 const TORRE_BLANCA = "♖";
 const CABALLO_BLANCO = "♘";
 const PEON_NEGRO = "♟";
-const casillasTexto = "64";
-const totalCasillas = Number(casillasTexto);
-const casillasPorJugador = totalCasillas / 2;
-console.log(`Tablero: ${totalCasillas} casillas (${casillasPorJugador} por bando).`);
+const CASILLAS_TEXTO = Number("64");
+const casillasPorJugador = CASILLAS_TEXTO / 2;
+console.log(`Tablero: ${CASILLAS_TEXTO} casillas (${casillasPorJugador} por bando).`);
 console.log(`Piezas activas: Rey ${REY_BLANCO}, Dama ${DAMA_BLANCA}, Torre ${TORRE_BLANCA}, Caballo ${CABALLO_BLANCO} frente a Peón ${PEON_NEGRO}`);
