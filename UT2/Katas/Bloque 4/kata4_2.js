@@ -1,3 +1,11 @@
+// Kata 4.2 [Nivel Intermedio]: Recorrido de la Matriz 8x8 del Tablero (Bucles Anidados for)
+// Objetivo: Utilizar dos bucles for anidados para iterar sobre las 8 filas y 8 columnas del tablero de ajedrez,
+// calculando coordenadas algebraicas y alternancia de colores.
+// Instrucciones: En un archivo kata4_2.js:
+// 1. Define un array con las columnas: const COLUMNAS = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];.
+// 2. Usa un bucle exterior para recorrer las filas (de 8 a 1) y un bucle interior para las columnas (de 0 a 7).
+// 3. Calcula si la casilla es clara u oscura con la expresión (fila + columnaIndex) % 2 === 0.
+// 4. Muestra en la consola la coordenada completa (ej. e4) y su color correspondiente.
 const COLUMNAS = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
 for (let fila = 8; fila >= 1; fila--) {
     for (let colIndex = 0; colIndex < COLUMNAS.length; colIndex++) {
@@ -5,7 +13,7 @@ for (let fila = 8; fila >= 1; fila--) {
         const coordenada = `${columna}${fila}`;
         const esClara = (fila + colIndex) % 2 === 0;
         const tipoCasilla = esClara ? 'Clara' : 'Oscura';
-// console.log(`Casilla ${coordenada} -> ${tipoCasilla}`);
+        console.log(`Casilla ${coordenada} -> ${tipoCasilla}`);
     }
 }
 console.log('Recorrido completo de las 64 casillas del tablero finalizado.');
