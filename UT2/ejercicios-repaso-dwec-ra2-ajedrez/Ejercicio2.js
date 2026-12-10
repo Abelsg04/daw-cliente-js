@@ -13,10 +13,10 @@ for (let fila = 8 ; fila >= 1; fila--) {
         let letra= COLUMNAS[i-1];
         if((fila +i)%2===0){
             contadorOscuras++;
-            console.log(`${letra}${fila} Blanca`);
+            console.log(`${letra}${fila} oscura`);
         }else{
             contadorClaras++;
-            console.log(`${letra}${fila} Negra`);
+            console.log(`${letra}${fila} clara`);
         }
     }
 }
