@@ -15,8 +15,8 @@
 //     Implementar una función capturar(pieza, color) que sume automáticamente los puntos según el valor de la pieza capturada.
 //     Usar === para comprobar si alguien ha llegado a 10 puntos exactos y mostrar un mensaje especial.
 function capturar(pieza,color){
-    pieza = pieza.toUpperCase();
-    color = color.toUpperCase();
+    pieza = pieza.trim().toUpperCase();
+    color = color.trim().toUpperCase();
     const PUNTOSDAMA = 9;
     const PUNTOSTORRE = 5;
     const PUNTOSCABALLO = 3;
