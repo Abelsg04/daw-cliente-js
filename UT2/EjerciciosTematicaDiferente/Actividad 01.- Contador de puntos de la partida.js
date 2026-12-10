@@ -74,8 +74,16 @@ while (salida) {
     }
 
     let pieza = prompt("Que pieza has capturado?")
-    let color = prompt("De que color es la pieza? ej blancas/negras")
-    capturar(pieza,color);
+    if (pieza === null || pieza.toLowerCase() === 'salir') {
+        salida = false;
+        break;
+    }
+
+    let color = prompt("¿Quién ha capturado la pieza? (blancas / negras)");
+    if (color === null) {
+        salida = false;
+        break;
+    }
     if(puntosBlancas===10 || puntosNegras===10){
         console.log("Alguien a alcanzado 10 puntos exactos")
     }
