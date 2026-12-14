@@ -1,5 +1,4 @@
-// Ejercicio 2: Calculadora de Expectativa de Victoria FIDE (Math.pow & toFixed) [2,0
-// Puntos]
+// Ejercicio 2: Calculadora de Expectativa de Victoria FIDE (Math.pow & toFixed) [2,0 Puntos]
 // La FIDE calcula la expectativa de puntos $E_A$ que un jugador A obtendrá frente a un jugador B según sus ELOs
 // ($R_A$ y $R_B$) mediante la fórmula:
 //     E_A = 1 / (1 + 10^((R_B - R_A) / 400))
@@ -16,14 +15,10 @@
 // • Retorno: Devuelve un objeto { expectativa: number, porcentajeStr: string } (ej. { expectativa: 0.6401,
 //     porcentajeStr: '64.0%' }).
 
-
-function calcularExpectativaVictoria(eloA, eloB) {
-    let expectativa = 1/(1+Math.pow(10,(eloB-eloA)/400))
-    expectativa = Number(expectativa.toFixed(4))
-    let porcentaje = 100 * expectativa
-    let porcentajeStr = porcentaje.toFixed(1)+"%"
-    return {expectativa,porcentajeStr}
+function calcularExpectativaVictoria(eloA, eloB){
+    let E_A=1/(1+Math.pow(10,(eloB - eloA) / 400));
+    let presicionNumerica = Number(E_A.toFixed(4));
+    let porcentajeFormateador = (presicionNumerica*100).toFixed(1)+"%";
+    return {expectativa: presicionNumerica, porcentajeStr: porcentajeFormateador};
 }
-let $R_A$ = 1000
-let $R_B$ = 2999
-console.log(calcularExpectativaVictoria($R_A$, $R_B$))
+console.log(calcularExpectativaVictoria(12,1));
