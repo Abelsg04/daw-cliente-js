@@ -3,15 +3,12 @@
 // Crea la función normalizarJugadorFIDE(nombreRaw, idFIDE) que:
 // • Limpieza de Espacios (0,5 pts): Elimine los espacios en blanco iniciales y finales mediante trim().
 // • Normalización de Texto (0,75 pts): Convierta todo el nombre a mayúsculas sostenidas usando toUpperCase().
-// • Formato FIDE ID (0,75 pts): Asegure que el código numérico de licencia tenga exactamente 8 dígitos rellenos con ceros a la
-// izquierda mediante padStart(8, '0').
+// • Formato FIDE ID (0,75 pts): Asegure que el código numérico de licencia tenga exactamente 8 dígitos rellenos con ceros a la izquierda mediante padStart(8, '0').
 
 function normalizarJugadorFIDE(nombreRaw, idFIDE){
-    let nombreRawTrim = nombreRaw.trim();
-    let idFIDETrim = idFIDE.trim();
-    let nombreeNormalizado = nombreRawTrim.toUpperCase()
-    let idFideNormalizado = idFIDETrim.padStart(8, '0')
-    return {Nombre:nombreeNormalizado, ID:idFideNormalizado}
+    let nombre=nombreRaw.trim().toUpperCase();
+    let id =idFIDE.padStart(8, '0');
+    return {Nombre: nombre, Id: id};
 }
 let nombre = 'AbelSG203'
 let idFIDE = '13123'

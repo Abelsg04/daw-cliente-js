@@ -12,16 +12,18 @@
 // • Reagrupación Formateada (0,5 pts): Vuelva a unir las jugadas con el separador de flecha ' -> ' empleando join().
 
 function formatearSecuenciaMovimientos(cadenaRaw) {
-    let textoUnificado = cadenaRaw.replaceAll(';', ',');
-    let arraySeparado = textoUnificado.split(',');
+    cadenaRaw = cadenaRaw.replaceAll(';', ' ').replaceAll(',', ' ');
 
-    let arrayLimpio = [];
-    for (let i = 0; i < arraySeparado.length; i++) {
-        let jugadaLimpia = arraySeparado[i].trim().toUpperCase();
-        arrayLimpio.push(jugadaLimpia);
+    let listaJugadas = cadenaRaw.split(' ');
+    let jugadasLimpias = [];
+
+    for (let cadena of listaJugadas) {
+        let jugada = cadena.trim().toUpperCase();
+        if (jugada !== '') {
+            jugadasLimpias.push(jugada);
+        }
     }
-
-    return arrayLimpio.join(' -> ');
+    return jugadasLimpias.join('->');
 }
 
 let cadena = ' e4 , e5 ; Nf3 , Nc6 ';

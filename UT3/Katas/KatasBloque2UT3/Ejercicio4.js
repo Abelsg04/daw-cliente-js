@@ -6,16 +6,17 @@
 // • Limpieza de Símbolos y Espacios (1,0 pt): Elimine los signos de valoración (!, ?) y elimine espacios duplicados dejando la
 //   secuencia de jugadas limpia.
 
-let partidaPGN = "1. e4 {El blanco domina el centro}   e5 2. Nf3! Nc6 3. Bb5?! {Apertura Española}    a6!! ";
-
 function limpiarComentariosPGN(textoPGN) {
-    let sinComentarios = textoPGN.replace(/\{[^}]*\}/g, "");
-
-    let sinSimbolos = sinComentarios.replaceAll("!", "").replaceAll("?", "");
-    
-    let textoLimpio = sinSimbolos.replace(/\s+/g, " ").trim();
-
-    return textoLimpio;
+    return textoPGN
+        // 1. Eliminar comentarios entre llaves {...} (1,0 pt)
+        .replaceAll(/\{[^}]*\}/g, "")
+        // 2. Eliminar signos de valoración (! y ?) y colapsar espacios duplicados (1,0 pt)
+        .replaceAll("!", "")
+        .replaceAll("?", "")
+        .replaceAll(/\s+/g, " ")
+        .trim();
 }
 
-console.log(limpiarComentariosPGN(partidaPGN));
+// --- PRUEBAS ---
+const pgnSucio = "1. e4! {Gran apertura clásica} e5 2. Nf3!! Nc6? {Defensa estándar} 3. Bb5!?";
+console.log(limpiarComentariosPGN(pgnSucio));
