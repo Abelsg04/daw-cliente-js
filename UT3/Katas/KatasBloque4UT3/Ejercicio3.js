@@ -3,8 +3,7 @@
 // • Idioma del Cliente: Lee navigator.language.
 // • Estado de Red: Lee el valor booleano de navigator.onLine.
 // • Mensaje Personalizado: Si está online y el idioma comienza por 'es', devuelve 'Conectado en español
-// (es-ES)'. Si está online en otro idioma, devuelve 'Connected in English (en-US)'. Si está offline, devuelve 'Sin
-// conexión a red'.
+// (es-ES)'. Si está online en otro idioma, devuelve 'Connected in English (en-US)'. Si está offline, devuelve 'Sin conexión a red'.
 // • Retorno: Devuelve un objeto con idioma, conectado y mensajeEstado.
 
 function verificarEstadoJugador(){
