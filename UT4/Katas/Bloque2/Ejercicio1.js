@@ -21,6 +21,5 @@ const jugadores = [
     { nombre: "Gukesh Dommaraju", elo: 2763 }
 ];
 
-// Llamada a tu función (ajusta el nombre si la has llamado distinto)
 console.log("Nombres en mayúsculas:", obtenerNombresMayusculas(jugadores));
 // Resultado esperado: ["MAGNUS CARLSEN", "HIKARU NAKAMURA", "FABIANO CARUANA", "GUKESH DOMMARAJU"]
